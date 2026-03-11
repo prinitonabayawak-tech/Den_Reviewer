@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Den Reviewer</title>
+<style>
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 12pt;
+    line-height: 1.7;
+    color: #1a1a1a;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 40px 50px;
+    background: #fff;
+  }
+  h1 {
+    font-size: 22pt;
+    color: #1a3a5c;
+    text-align: center;
+    border-bottom: 3px solid #1a3a5c;
+    padding-bottom: 10px;
+    margin-bottom: 4px;
+  }
+  .subtitle {
+    text-align: center;
+    color: #555;
+    font-size: 11pt;
+    margin-bottom: 36px;
+  }
+  h2 {
+    font-size: 15pt;
+    color: #fff;
+    background-color: #1a3a5c;
+    padding: 8px 14px;
+    border-radius: 4px;
+    margin-top: 36px;
+    margin-bottom: 10px;
+  }
+  h3 {
+    font-size: 13pt;
+    color: #1a3a5c;
+    border-left: 4px solid #4a90d9;
+    padding-left: 10px;
+    margin-top: 22px;
+    margin-bottom: 8px;
+  }
+  h4 {
+    font-size: 11.5pt;
+    color: #333;
+    margin-top: 16px;
+    margin-bottom: 4px;
+    font-weight: bold;
+  }
+  p { margin: 6px 0 10px; }
+  ul { margin: 6px 0 10px 20px; }
+  li { margin-bottom: 4px; }
+  code, pre {
+    font-family: 'Courier New', monospace;
+    background: #f0f4f8;
+    border: 1px solid #cdd5e0;
+    border-radius: 4px;
+  }
+  code {
+    font-size: 10.5pt;
+    padding: 1px 5px;
+  }
+  pre {
+    font-size: 10pt;
+    padding: 12px 16px;
+    overflow-x: auto;
+    line-height: 1.5;
+    margin: 10px 0 16px;
+  }
+  .key-term {
+    font-weight: bold;
+    color: #b5451b;
+  }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 10px 0 18px;
+    font-size: 11pt;
+  }
+  th {
+    background: #1a3a5c;
+    color: #fff;
+    padding: 8px 12px;
+    text-align: left;
+  }
+  td {
+    border: 1px solid #cdd5e0;
+    padding: 7px 12px;
+  }
+  tr:nth-child(even) td { background: #f5f8fc; }
+  .tip {
+    background: #e8f5e9;
+    border-left: 4px solid #2e7d32;
+    padding: 10px 14px;
+    margin: 12px 0;
+    border-radius: 0 4px 4px 0;
+    font-size: 11pt;
+  }
+  .warning {
+    background: #fff8e1;
+    border-left: 4px solid #f9a825;
+    padding: 10px 14px;
+    margin: 12px 0;
+    border-radius: 0 4px 4px 0;
+    font-size: 11pt;
+  }
+  .divider {
+    border: none;
+    border-top: 1px solid #cdd5e0;
+    margin: 30px 0;
+  }
+  .toc {
+    background: #f5f8fc;
+    border: 1px solid #cdd5e0;
+    border-radius: 6px;
+    padding: 18px 24px;
+    margin-bottom: 32px;
+  }
+  .toc h2 {
+    background: none;
+    color: #1a3a5c;
+    padding: 0;
+    border-radius: 0;
+    font-size: 13pt;
+    margin-top: 0;
+  }
+  .toc ol { margin: 8px 0 0 18px; }
+  .toc li { margin-bottom: 3px; }
+  .toc a { color: #1a3a5c; text-decoration: none; }
+  .toc a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+
+<h1>HTML, CSS &amp; Forms — Den Exam Reviewer</h1>
+
+<div class="toc">
+  <h2>📚 Table of Contents</h2>
+  <ol>
+    <li><a href="#html-basics">HTML Basics</a></li>
+    <li><a href="#html-elements">Common HTML Elements &amp; Tags</a></li>
+    <li><a href="#css">CSS – Cascading Style Sheets</a></li>
+    <li><a href="#css-methods">CSS Methods (Inline, Internal, External)</a></li>
+    <li><a href="#css-model">The CSS Model (Selector, Property, Value)</a></li>
+    <li><a href="#forms">HTML Forms</a></li>
+    <li><a href="#form-elements">Form Input Elements</a></li>
+    <li><a href="#cheatsheet">Quick-Reference Cheat Sheet</a></li>
+    <li><a href="#practice">Practice Questions</a></li>
+  </ol>
+</div>
+
+<!-- ===================== SECTION 1 ===================== -->
+<h2 id="html-basics">1. HTML Basics</h2>
+
+<h3>What is HTML?</h3>
+<p><span class="key-term">HTML</span> stands for <strong>HyperText Markup Language</strong>. It is the standard language used to create and structure content on the web. HTML uses <em>tags</em> to define elements such as headings, paragraphs, links, images, and forms.</p>
+
+<h3>Basic Structure of an HTML Document</h3>
+<pre>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;Page Title&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;!-- Page content goes here --&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</pre>
+
+<table>
+  <tr><th>Tag</th><th>Purpose</th></tr>
+  <tr><td><code>&lt;!DOCTYPE html&gt;</code></td><td>Declares the document type as HTML5</td></tr>
+  <tr><td><code>&lt;html&gt;</code></td><td>Root element of every HTML page</td></tr>
+  <tr><td><code>&lt;head&gt;</code></td><td>Contains metadata (title, links to CSS, etc.) — not visible on the page</td></tr>
+  <tr><td><code>&lt;title&gt;</code></td><td>Sets the text shown in the browser tab</td></tr>
+  <tr><td><code>&lt;body&gt;</code></td><td>Contains all visible page content</td></tr>
+</table>
+
+<div class="tip">💡 <strong>Tip:</strong> Every opening tag (e.g., <code>&lt;p&gt;</code>) must have a matching closing tag (e.g., <code>&lt;/p&gt;</code>), except for self-closing tags like <code>&lt;br /&gt;</code> and <code>&lt;input /&gt;</code>.</div>
+
+<!-- ===================== SECTION 2 ===================== -->
+<h2 id="html-elements">2. Common HTML Elements &amp; Tags</h2>
+
+<h3>Text &amp; Structure Tags</h3>
+<table>
+  <tr><th>Tag</th><th>Description</th><th>Example</th></tr>
+  <tr><td><code>&lt;h1&gt; – &lt;h6&gt;</code></td><td>Headings (h1 = largest, h6 = smallest)</td><td><code>&lt;h1&gt;Main Title&lt;/h1&gt;</code></td></tr>
+  <tr><td><code>&lt;p&gt;</code></td><td>Paragraph</td><td><code>&lt;p&gt;Hello World&lt;/p&gt;</code></td></tr>
+  <tr><td><code>&lt;br /&gt;</code></td><td>Line break (self-closing)</td><td><code>Line 1&lt;br /&gt;Line 2</code></td></tr>
+  <tr><td><code>&lt;hr /&gt;</code></td><td>Horizontal rule / divider</td><td><code>&lt;hr /&gt;</code></td></tr>
+  <tr><td><code>&lt;strong&gt;</code></td><td>Bold text</td><td><code>&lt;strong&gt;Bold&lt;/strong&gt;</code></td></tr>
+  <tr><td><code>&lt;em&gt;</code></td><td>Italic text (emphasis)</td><td><code>&lt;em&gt;Italic&lt;/em&gt;</code></td></tr>
+</table>
+
+<h3>Lists</h3>
+<table>
+  <tr><th>Tag</th><th>Description</th></tr>
+  <tr><td><code>&lt;ul&gt;</code></td><td>Unordered (bulleted) list</td></tr>
+  <tr><td><code>&lt;ol&gt;</code></td><td>Ordered (numbered) list</td></tr>
+  <tr><td><code>&lt;li&gt;</code></td><td>List item (used inside &lt;ul&gt; or &lt;ol&gt;)</td></tr>
+</table>
+
+<h3>Links &amp; Images</h3>
+<pre>&lt;!-- Hyperlink --&gt;
+&lt;a href="https://www.w3schools.com"&gt;Visit W3Schools&lt;/a&gt;
+
+&lt;!-- Image --&gt;
+&lt;img src="photo.jpg" alt="A description of the image" /&gt;</pre>
+
+<table>
+  <tr><th>Attribute</th><th>Used On</th><th>Meaning</th></tr>
+  <tr><td><code>href</code></td><td><code>&lt;a&gt;</code></td><td>The URL or file path the link points to</td></tr>
+  <tr><td><code>src</code></td><td><code>&lt;img&gt;</code></td><td>The path/URL to the image file</td></tr>
+  <tr><td><code>alt</code></td><td><code>&lt;img&gt;</code></td><td>Alternate text shown if the image fails to load (also helps accessibility)</td></tr>
+</table>
+
+<!-- ===================== SECTION 3 ===================== -->
+<h2 id="css">3. CSS – Cascading Style Sheets</h2>
+
+<h3>What is CSS?</h3>
+<p><span class="key-term">CSS</span> stands for <strong>Cascading Style Sheets</strong>. It is a language used to <em>describe the presentation</em> (appearance and layout) of a document written in a markup language such as HTML. CSS controls colors, fonts, spacing, sizes, and more.</p>
+
+<h3>HTML vs. CSS: Why Use CSS?</h3>
+<table>
+  <tr><th>Approach</th><th>Code</th><th>Problem / Benefit</th></tr>
+  <tr><td>HTML only</td><td><code>&lt;body bgcolor="#FF0000"&gt;</code></td><td>Style mixed inside HTML — hard to maintain and update</td></tr>
+  <tr><td>CSS</td><td><code>body { background-color: #FF0000; }</code></td><td>Style is separated from content — easier to maintain and reuse</td></tr>
+</table>
+
+<div class="tip">💡 <strong>Key benefit of CSS:</strong> One CSS rule can style hundreds of pages at once. Changing a single property updates the look of your entire website.</div>
+
+<!-- ===================== SECTION 4 ===================== -->
+<h2 id="css-methods">4. CSS Methods</h2>
+<p>There are three ways to apply CSS to an HTML document:</p>
+
+<h3>Method 1 – Inline CSS</h3>
+<p>Applied directly on a single HTML element using the <code>style</code> attribute. Affects only that one element.</p>
+<pre>&lt;p style="color: blue; font-size: 14pt;"&gt;This is blue text.&lt;/p&gt;</pre>
+<ul>
+  <li><strong>Scope:</strong> Single element only</li>
+  <li><strong>Best for:</strong> Quick one-off styling or testing</li>
+  <li><strong>Drawback:</strong> Cannot reuse; clutters HTML</li>
+</ul>
+
+<h3>Method 2 – Internal CSS</h3>
+<p>Written inside a <code>&lt;style&gt;</code> tag placed in the <code>&lt;head&gt;</code> section of the HTML file. Applies to the whole page.</p>
+<pre>&lt;head&gt;
+  &lt;style type="text/css"&gt;
+    body {
+      background-color: #FF0000;
+    }
+    p {
+      color: white;
+    }
+  &lt;/style&gt;
+&lt;/head&gt;</pre>
+<ul>
+  <li><strong>Scope:</strong> Entire single HTML page</li>
+  <li><strong>Best for:</strong> Single-page projects or page-specific styles</li>
+  <li><strong>Drawback:</strong> Not reusable across multiple pages</li>
+</ul>
+
+<h3>Method 3 – External CSS</h3>
+<p>CSS is written in a separate <code>.css</code> file and linked to HTML pages using the <code>&lt;link&gt;</code> tag. This is the most professional and recommended method.</p>
+<pre>&lt;!-- In the HTML &lt;head&gt; section --&gt;
+&lt;link rel="stylesheet" type="text/css" href="style/style.css" /&gt;</pre>
+<ul>
+  <li><strong>Scope:</strong> Multiple HTML pages can share one CSS file</li>
+  <li><strong>Best for:</strong> Full websites with multiple pages</li>
+  <li><strong>Benefit:</strong> Change the CSS file once → all linked pages update instantly</li>
+</ul>
+
+<table>
+  <tr><th>Method</th><th>Where Written</th><th>Scope</th><th>Recommended?</th></tr>
+  <tr><td>Inline</td><td>Inside an HTML tag (<code>style="..."</code>)</td><td>One element</td><td>No (for large projects)</td></tr>
+  <tr><td>Internal</td><td><code>&lt;style&gt;</code> in <code>&lt;head&gt;</code></td><td>One page</td><td>Sometimes</td></tr>
+  <tr><td>External</td><td>Separate <code>.css</code> file</td><td>Whole website</td><td>✅ Yes</td></tr>
+</table>
+
+<!-- ===================== SECTION 5 ===================== -->
+<h2 id="css-model">5. The CSS Model</h2>
+
+<h3>Syntax</h3>
+<pre>selector { property: value; }</pre>
+
+<table>
+  <tr><th>Part</th><th>Meaning</th><th>Example</th></tr>
+  <tr><td><span class="key-term">Selector</span></td><td>The HTML tag or element the rule applies to</td><td><code>body</code>, <code>p</code>, <code>h1</code></td></tr>
+  <tr><td><span class="key-term">Property</span></td><td>The style attribute you want to change</td><td><code>background-color</code>, <code>color</code>, <code>font-size</code></td></tr>
+  <tr><td><span class="key-term">Value</span></td><td>The setting you assign to that property</td><td><code>#FF0000</code>, <code>blue</code>, <code>16px</code></td></tr>
+</table>
+
+<h3>Common CSS Properties</h3>
+<table>
+  <tr><th>Property</th><th>What It Does</th><th>Example Value</th></tr>
+  <tr><td><code>background-color</code></td><td>Sets the background color</td><td><code>#FF0000</code> or <code>red</code></td></tr>
+  <tr><td><code>color</code></td><td>Sets the text color</td><td><code>blue</code></td></tr>
+  <tr><td><code>font-size</code></td><td>Sets the size of the text</td><td><code>14px</code> or <code>12pt</code></td></tr>
+  <tr><td><code>font-family</code></td><td>Sets the typeface</td><td><code>Arial, sans-serif</code></td></tr>
+  <tr><td><code>text-align</code></td><td>Aligns text</td><td><code>left</code>, <code>center</code>, <code>right</code></td></tr>
+  <tr><td><code>margin</code></td><td>Space outside an element</td><td><code>10px</code></td></tr>
+  <tr><td><code>padding</code></td><td>Space inside an element (around content)</td><td><code>5px 10px</code></td></tr>
+  <tr><td><code>border</code></td><td>Adds a border around an element</td><td><code>1px solid black</code></td></tr>
+  <tr><td><code>width</code> / <code>height</code></td><td>Sets element dimensions</td><td><code>200px</code> or <code>50%</code></td></tr>
+</table>
+
+<h3>Multiple Rules Example</h3>
+<pre>body {
+  background-color: #f0f0f0;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #1a3a5c;
+  text-align: center;
+}
+
+p {
+  font-size: 14px;
+  margin: 10px;
+}</pre>
+
+<!-- ===================== SECTION 6 ===================== -->
+<h2 id="forms">6. HTML Forms</h2>
+
+<h3>What are Forms?</h3>
+<p><span class="key-term">HTML Forms</span> are used to <strong>collect input from the user</strong> and pass that data to a server for processing. Examples include login pages, registration forms, search bars, and surveys.</p>
+
+<h3>The <code>&lt;form&gt;</code> Tag</h3>
+<p>All form elements must be placed inside a <code>&lt;form&gt;</code> tag. The form tag can carry important attributes:</p>
+<pre>&lt;form name="myForm" action="submit.php" method="get"&gt;
+  &lt;!-- form elements go here --&gt;
+&lt;/form&gt;</pre>
+
+<table>
+  <tr><th>Attribute</th><th>Meaning</th><th>Common Values</th></tr>
+  <tr><td><code>name</code></td><td>Identifies the form</td><td>Any text, e.g. <code>"input"</code></td></tr>
+  <tr><td><code>action</code></td><td>The URL or file that will process the form data</td><td>e.g., <code>"login.php"</code></td></tr>
+  <tr><td><code>method</code></td><td>How data is sent to the server</td><td><code>get</code> or <code>post</code></td></tr>
+</table>
+
+<div class="tip">💡 <strong>GET vs POST:</strong> <code>method="get"</code> appends form data to the URL (visible). <code>method="post"</code> sends data in the request body (more secure for passwords).</div>
+
+<!-- ===================== SECTION 7 ===================== -->
+<h2 id="form-elements">7. Form Input Elements</h2>
+
+<h3>7.1 Text Field</h3>
+<p>Creates a single-line text input box where the user can type freely.</p>
+<pre>&lt;form&gt;
+  First name: &lt;input type="text" name="firstname" /&gt;&lt;br /&gt;
+  Last name:  &lt;input type="text" name="lastname" /&gt;
+&lt;/form&gt;</pre>
+<ul>
+  <li><code>type="text"</code> — specifies a plain text input</li>
+  <li><code>name</code> — identifies the field when data is sent to the server</li>
+</ul>
+
+<h3>7.2 Password Field</h3>
+<p>Like a text field, but characters are hidden (shown as dots or asterisks) to protect sensitive input.</p>
+<pre>&lt;form&gt;
+  Password: &lt;input type="password" name="pwd"&gt;
+&lt;/form&gt;</pre>
+<ul>
+  <li><code>type="password"</code> — masks characters as the user types</li>
+  <li>The actual value is still sent to the server as plain text unless HTTPS is used</li>
+</ul>
+
+<h3>7.3 Radio Buttons</h3>
+<p>Allows the user to select <strong>only one option</strong> from a group. All buttons in the same group must share the same <code>name</code> attribute.</p>
+<pre>&lt;form&gt;
+  &lt;input type="radio" name="gender" value="male" /&gt; Male&lt;br /&gt;
+  &lt;input type="radio" name="gender" value="female" /&gt; Female
+&lt;/form&gt;</pre>
+<ul>
+  <li><code>type="radio"</code> — creates a circular toggle button</li>
+  <li><code>name</code> — must be the <em>same</em> for all buttons in the group to enforce "one selection only"</li>
+  <li><code>value</code> — the data sent to the server when that option is selected</li>
+</ul>
+<div class="warning">⚠️ <strong>Common mistake:</strong> If radio buttons have different <code>name</code> values, they will not be grouped — the user will be able to select more than one at a time.</div>
+
+<h3>7.4 Checkboxes</h3>
+<p>Allows the user to select <strong>one or more items</strong> from a list. Unlike radio buttons, multiple checkboxes can be checked at once.</p>
+<pre>&lt;form&gt;
+  &lt;input type="checkbox" name="color" value="Red" /&gt; I like red &lt;br /&gt;
+  &lt;input type="checkbox" name="color" value="Yellow" /&gt; I like yellow
+&lt;/form&gt;</pre>
+<ul>
+  <li><code>type="checkbox"</code> — creates a square toggle box</li>
+  <li>Multiple checkboxes can share the same <code>name</code> (the server receives all checked values)</li>
+</ul>
+
+<h3>7.5 Select (Drop-Down List)</h3>
+<p>Creates a pull-down menu that lets the user choose one option from a list.</p>
+<pre>&lt;form&gt;
+  &lt;select&gt;
+    &lt;option value="UST"&gt;UST&lt;/option&gt;
+    &lt;option value="DLSU"&gt;DLSU&lt;/option&gt;
+    &lt;option value="UP"&gt;UP&lt;/option&gt;
+  &lt;/select&gt;
+&lt;/form&gt;</pre>
+<ul>
+  <li><code>&lt;select&gt;</code> — defines the drop-down list container</li>
+  <li><code>&lt;option&gt;</code> — each item in the list; the <code>value</code> attribute is what gets sent to the server</li>
+  <li>The text between <code>&lt;option&gt;</code> tags is what the user sees in the list</li>
+</ul>
+
+<h3>7.6 Submit Button</h3>
+<p>Sends all form data to the server when clicked.</p>
+<pre>&lt;form name="input" action="" method="get"&gt;
+  &lt;input type="submit" value="Submit" /&gt;
+&lt;/form&gt;</pre>
+<ul>
+  <li><code>type="submit"</code> — creates the submit button</li>
+  <li><code>value</code> — the text label displayed on the button</li>
+  <li>When clicked, the form data is sent to the URL specified in the <code>action</code> attribute</li>
+</ul>
+
+<h3>Complete Form Example</h3>
+<pre>&lt;form name="registration" action="register.php" method="post"&gt;
+
+  &lt;!-- Text fields --&gt;
+  First name: &lt;input type="text" name="firstname" /&gt;&lt;br /&gt;
+  Last name:  &lt;input type="text" name="lastname" /&gt;&lt;br /&gt;
+
+  &lt;!-- Password --&gt;
+  Password: &lt;input type="password" name="pwd" /&gt;&lt;br /&gt;
+
+  &lt;!-- Radio buttons --&gt;
+  Gender:
+  &lt;input type="radio" name="gender" value="male" /&gt; Male
+  &lt;input type="radio" name="gender" value="female" /&gt; Female&lt;br /&gt;
+
+  &lt;!-- Checkboxes --&gt;
+  Favorite colors:&lt;br /&gt;
+  &lt;input type="checkbox" name="color" value="Red" /&gt; Red&lt;br /&gt;
+  &lt;input type="checkbox" name="color" value="Blue" /&gt; Blue&lt;br /&gt;
+
+  &lt;!-- Drop-down --&gt;
+  School:
+  &lt;select name="school"&gt;
+    &lt;option value="UST"&gt;UST&lt;/option&gt;
+    &lt;option value="DLSU"&gt;DLSU&lt;/option&gt;
+    &lt;option value="UP"&gt;UP&lt;/option&gt;
+  &lt;/select&gt;&lt;br /&gt;&lt;br /&gt;
+
+  &lt;!-- Submit --&gt;
+  &lt;input type="submit" value="Register" /&gt;
+
+&lt;/form&gt;</pre>
+
+<!-- ===================== SECTION 8 ===================== -->
+<h2 id="cheatsheet">8. Quick-Reference Cheat Sheet</h2>
+
+<h3>HTML Tags Summary</h3>
+<table>
+  <tr><th>Tag</th><th>What it Does</th></tr>
+  <tr><td><code>&lt;html&gt;</code></td><td>Root element of the page</td></tr>
+  <tr><td><code>&lt;head&gt;</code></td><td>Metadata container (not visible)</td></tr>
+  <tr><td><code>&lt;body&gt;</code></td><td>Visible page content</td></tr>
+  <tr><td><code>&lt;h1&gt;–&lt;h6&gt;</code></td><td>Headings (biggest to smallest)</td></tr>
+  <tr><td><code>&lt;p&gt;</code></td><td>Paragraph</td></tr>
+  <tr><td><code>&lt;a href=""&gt;</code></td><td>Hyperlink</td></tr>
+  <tr><td><code>&lt;img src="" alt=""&gt;</code></td><td>Image</td></tr>
+  <tr><td><code>&lt;ul&gt; / &lt;ol&gt; / &lt;li&gt;</code></td><td>Unordered / Ordered list / List item</td></tr>
+  <tr><td><code>&lt;br /&gt;</code></td><td>Line break</td></tr>
+  <tr><td><code>&lt;strong&gt;</code></td><td>Bold text</td></tr>
+  <tr><td><code>&lt;em&gt;</code></td><td>Italic text</td></tr>
+  <tr><td><code>&lt;style&gt;</code></td><td>Internal CSS block</td></tr>
+  <tr><td><code>&lt;link rel="stylesheet"&gt;</code></td><td>Links external CSS file</td></tr>
+  <tr><td><code>&lt;form&gt;</code></td><td>Form container</td></tr>
+  <tr><td><code>&lt;input type="text"&gt;</code></td><td>Text field</td></tr>
+  <tr><td><code>&lt;input type="password"&gt;</code></td><td>Password field</td></tr>
+  <tr><td><code>&lt;input type="radio"&gt;</code></td><td>Radio button</td></tr>
+  <tr><td><code>&lt;input type="checkbox"&gt;</code></td><td>Checkbox</td></tr>
+  <tr><td><code>&lt;select&gt; / &lt;option&gt;</code></td><td>Drop-down list / option item</td></tr>
+  <tr><td><code>&lt;input type="submit"&gt;</code></td><td>Submit button</td></tr>
+</table>
+
+<h3>CSS Methods at a Glance</h3>
+<table>
+  <tr><th>Method</th><th>Syntax</th></tr>
+  <tr><td>Inline</td><td><code>&lt;tag style="property: value;"&gt;</code></td></tr>
+  <tr><td>Internal</td><td><code>&lt;style type="text/css"&gt; selector { property: value; } &lt;/style&gt;</code></td></tr>
+  <tr><td>External</td><td><code>&lt;link rel="stylesheet" type="text/css" href="style.css" /&gt;</code></td></tr>
+</table>
+
+<h3>Form Input Types Summary</h3>
+<table>
+  <tr><th>Input Type</th><th>Tag / Syntax</th><th>Allows</th></tr>
+  <tr><td>Text</td><td><code>&lt;input type="text"&gt;</code></td><td>Any text, one line</td></tr>
+  <tr><td>Password</td><td><code>&lt;input type="password"&gt;</code></td><td>Hidden text entry</td></tr>
+  <tr><td>Radio</td><td><code>&lt;input type="radio"&gt;</code></td><td>One choice from group</td></tr>
+  <tr><td>Checkbox</td><td><code>&lt;input type="checkbox"&gt;</code></td><td>Multiple choices</td></tr>
+  <tr><td>Select</td><td><code>&lt;select&gt;&lt;option&gt;...&lt;/option&gt;&lt;/select&gt;</code></td><td>One from drop-down list</td></tr>
+  <tr><td>Submit</td><td><code>&lt;input type="submit"&gt;</code></td><td>Sends form data to server</td></tr>
+</table>
+
+<hr class="divider">
+<p style="text-align:center; color:#888; font-size:10pt;">Reference: <a href="http://www.w3schools.com/html/html_forms.asp">w3schools.com/html/html_forms.asp</a> &nbsp;|&nbsp; <a href="http://www.w3schools.com/css/default.asp">w3schools.com/css</a></p>
+
+</body>
+</html>
